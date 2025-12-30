@@ -1,0 +1,4 @@
+class ReadOnlyFile extends ReadableFile
+{
+    
+}

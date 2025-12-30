@@ -1,0 +1,4 @@
+interface Scan
+{
+    void scan();
+}
